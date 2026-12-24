@@ -1,42 +1,21 @@
-# .
+# StokKu — Smart Pantry & Medicine Expiration Tracker
 
-This template should help get you started developing with Vue 3 in Vite.
+StokKu adalah aplikasi manajemen inventaris pribadi untuk mencatat dan memantau persediaan barang berdasarkan jumlah stok dan tanggal kedaluwarsa. Aplikasi ini membantu pengguna mengelola bahan makanan, obat-obatan, dan produk perawatan pribadi dengan fitur Auto-Countdown serta metode FEFO (*First Expired, First Out*) untuk memprioritaskan barang yang harus digunakan lebih dahulu.
 
-## Recommended IDE Setup
+## Tech Stack
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- **Frontend:** Vue 3, Vue Router, Pinia, TypeScript, Vite
+- **Backend:** Cloudflare Workers, Hono
+- **Database:** Cloudflare D1 (SQLite), Drizzle ORM
+- **Validation:** Zod, `@hono/zod-validator`
+- **Tooling:** pnpm, Wrangler
 
-## Recommended Browser Setup
+## Fitur Utama
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-pnpm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-pnpm dev
-```
-
-### Type-Check, Compile and Minify for Production
-
-```sh
-pnpm build
-```
+- **Manajemen Data Barang:** Menambah, melihat, mengedit, dan menghapus barang berdasarkan nama, jumlah stok, kategori, lokasi penyimpanan, dan tanggal kedaluwarsa.
+- **Auto-Countdown:** Menghitung sisa hari menuju tanggal kedaluwarsa secara otomatis.
+- **Indikator Kedaluwarsa:** Mengelompokkan barang menjadi Aman, Segera Habiskan, dan Kedaluwarsa.
+- **FEFO (*First Expired, First Out*):** Memprioritaskan barang dengan tanggal kedaluwarsa paling dekat.
+- **Dashboard Ringkasan:** Menampilkan informasi jumlah dan status persediaan barang.
+- **Filter Barang:** Memudahkan pencarian berdasarkan kategori dan lokasi penyimpanan.
+- **Manajemen Stok:** Memperbarui jumlah barang melalui aksi Terpakai, Habis, dan Buang.
