@@ -1,48 +1,42 @@
-# StokKu — Smart Pantry & Medicine Expiration Tracker
+# .
 
-Aplikasi manajemen inventaris pribadi untuk memantau stok bahan makanan, obat-obatan, dan produk perawatan rumah tangga berdasarkan tanggal kedaluwarsa. Dilengkapi sistem Auto-Countdown dan metode FEFO (*First Expired, First Out*) untuk membantu pengguna memprioritaskan barang yang harus digunakan lebih dahulu.
+This template should help get you started developing with Vue 3 in Vite.
 
-## Tech Stack
+## Recommended IDE Setup
 
-- **Frontend:** Vue 3, Vue Router, Pinia, TypeScript, Vite
-- **Backend / Edge:** Cloudflare Workers, Hono
-- **Database:** Cloudflare D1 (SQLite), Drizzle ORM
-- **Validation:** Zod, `@hono/zod-validator`
-- **Tooling:** pnpm, Wrangler
+[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
 
-## Fitur Utama
+## Recommended Browser Setup
 
-### Fase 1 — Core Inventory
+- Chromium-based browsers (Chrome, Edge, Brave, etc.):
+  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
+  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
+- Firefox:
+  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
+  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
 
-- **Manajemen Data Barang:** Tambah, lihat, edit, dan hapus barang berdasarkan nama, jumlah stok, kategori, lokasi penyimpanan, dan tanggal kedaluwarsa.
-- **Auto-Countdown:** Menghitung sisa hari menuju tanggal kedaluwarsa secara otomatis.
-- **Indikator Kedaluwarsa:** Mengelompokkan barang menjadi Aman, Segera Habiskan, dan Kedaluwarsa.
-- **FEFO (First Expired, First Out):** Mengurutkan barang berdasarkan tanggal kedaluwarsa terdekat.
+## Type Support for `.vue` Imports in TS
 
-### Fase 2 — Dashboard & Stock Management
+TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
 
-- **Dashboard Ringkasan:** Menampilkan jumlah barang berdasarkan status kedaluwarsa.
-- **Filter Kategori & Lokasi:** Mempermudah pencarian barang.
-- **Aksi Cepat Stok:** Memperbarui jumlah stok melalui tombol Terpakai, Habis, dan Buang (Expired).
+## Customize configuration
 
-## Kategori & Lokasi Penyimpanan
+See [Vite Configuration Reference](https://vite.dev/config/).
 
-- **Kategori:** Makanan/Minuman, Obat-obatan, Skincare/Kosmetik, Bumbu.
-- **Lokasi:** Kulkas, Kotak P3K, Lemari.
+## Project Setup
 
-## Aturan Status Kedaluwarsa
+```sh
+pnpm install
+```
 
-- **Aman:** Lebih dari 14 hari sebelum kedaluwarsa.
-- **Segera Habiskan:** 1–14 hari sebelum kedaluwarsa.
-- **Kedaluwarsa:** Tanggal kedaluwarsa sudah terlewati.
+### Compile and Hot-Reload for Development
 
-## Perintah Utama
+```sh
+pnpm dev
+```
 
-Perintah akan disesuaikan dengan konfigurasi project setelah setup awal selesai.
+### Type-Check, Compile and Minify for Production
 
-## Status Pengembangan
-
-- Fondasi project
-- Database dan backend
-- Frontend dan integrasi
-- Pengujian dan deployment
+```sh
+pnpm build
+```
